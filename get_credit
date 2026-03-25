@@ -1,0 +1,13 @@
+const express = require("express");
+const app = express();
+
+app.get("/api/credit", (req, res) => {
+  res.json({
+    customerId: "123",
+    TotalLimit: 500000,
+    riskScore: 6,
+    AvailableAmount: 750000
+  });
+});
+
+app.listen(5000, () => console.log("API running"));
